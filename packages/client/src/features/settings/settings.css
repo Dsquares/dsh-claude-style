@@ -417,6 +417,7 @@ body[data-dsh-claude-style] .dsh-claude-settings-row-title[data-experimental] {
 }
 
 body[data-dsh-claude-style] .dsh-claude-settings-row-tag {
+  display: none;
   flex: none;
 }
 

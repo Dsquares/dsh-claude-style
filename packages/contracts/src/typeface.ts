@@ -110,8 +110,8 @@ export function toggleFontInStack(list: readonly string[], raw: string): string[
  */
 export const FONT_PRESET_BASE = {
   claude: {
-    [FONT_ROLE_PROSE]: "'Anthropic Serif Web Text','Anthropic Serif','Claude Style Noto Serif','Claude Style Symbols','Noto Sans SC','Source Han Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif",
-    [FONT_ROLE_UI]: "'Anthropic Sans Web Text','Anthropic Sans','Claude Style Inter','Claude Style Symbols','Noto Sans SC','Source Han Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Helvetica,Arial,sans-serif",
+    [FONT_ROLE_PROSE]: "'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif",
+    [FONT_ROLE_UI]: "'Montserrat',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif",
     [FONT_ROLE_CODE]: "'Anthropic Mono Web','Anthropic Mono Variable','Anthropic Mono','JetBrains Mono','Noto Sans SC','Source Han Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',ui-monospace,'SF Mono','Fira Code',Consolas,'Liberation Mono',Menlo,Courier,monospace",
   },
   system: {
@@ -124,8 +124,8 @@ export const FONT_PRESET_BASE = {
 /** Concise primary family label displayed on a card when no custom stack is set. */
 export const FONT_PRESET_PRIMARY_LABEL = {
   claude: {
-    [FONT_ROLE_PROSE]: 'Anthropic Serif',
-    [FONT_ROLE_UI]: 'Anthropic Sans',
+    [FONT_ROLE_PROSE]: 'Montserrat',
+    [FONT_ROLE_UI]: 'Montserrat',
     [FONT_ROLE_CODE]: 'Anthropic Mono',
   },
   system: {
