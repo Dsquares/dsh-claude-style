@@ -1,7 +1,7 @@
 {
   "name": "@deepseek-ai/dsh-claude-style",
   "description": "Dsquares fork of the Claude Code Desktop theme for DeepSeek Harness (dsh) web GUI, in Dsquares colours",
-  "version": "0.24.0-dsquares.3",
+  "version": "0.24.0-dsquares.4",
   "type": "module",
   "main": "lib/host/index.js",
   "icon": "lib/claude-mark.svg",

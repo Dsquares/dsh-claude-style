@@ -81,22 +81,10 @@ export function createAccountRows(options: { hostMenu: HostAccountMenu, openBan(
    * so the hover plate covers the name and not the divider that follows it.
    * Whether that row is a button is the header sync's business (syncBanEntry).
    */
-  function buildAccountHeader(username: string) {
+  function buildAccountHeader(_username: string) {
     const header = buildElement('div', 'dsh-claude-account-popover-header')
     header.setAttribute('data-dsh-claude-ban-row', '')
-
-    const rowEl = buildElement('div', 'dsh-claude-account-popover-row')
-
-    const nameEl = buildElement('div', 'dsh-claude-account-popover-name', username)
-
-    const divider = buildElement('div', 'dsh-claude-account-popover-divider')
-    // The role is what the shared separator rule reads (shared/popover.css), so
-    // this line is the same line as every other separator in a card.
-    divider.setAttribute('role', 'separator')
-
-    rowEl.appendChild(nameEl)
-    header.appendChild(rowEl)
-    header.appendChild(divider)
+    // The profile row is disabled for D-Harness; the menu starts directly with Settings.
     return header
   }
 

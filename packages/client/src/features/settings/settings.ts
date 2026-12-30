@@ -1,5 +1,5 @@
 import * as React from 'react'
-import { BUNDLE_CONFIG_SLOT, PACKAGE_NAME, REPOSITORY_URL, SETTINGS_SCROLLER_ATTR, SETTINGS_SECTION_SLOT, USERNAME_MAX } from '../../constants'
+import { BUNDLE_CONFIG_SLOT, PACKAGE_NAME, SETTINGS_SCROLLER_ATTR, SETTINGS_SECTION_SLOT, USERNAME_MAX } from '../../constants'
 import { SEGMENT_CLASS } from '../../shared/segment-control'
 import { loadModelCopy, onModelCopyLoaded } from '../../shared/model-copy'
 import { createHostAccountMenu } from '../../shared/host-account-menu'
@@ -125,23 +125,10 @@ export function ClaudeStyleSettingsTabStrip(props: { active: SettingsTabId, onPi
  * growing the link into a button to the left of the mark (settings.css).
  */
 function ClaudeStyleSettingsHeading() {
-  const label = copy('repository')
   return React.createElement(
     'div',
     { className: 'dsh-claude-settings-title' },
     React.createElement('span', null, copy('title')),
-    React.createElement(
-      'a',
-      {
-        className: 'dsh-claude-settings-repo',
-        href: REPOSITORY_URL,
-        target: '_blank',
-        rel: 'noopener noreferrer',
-        title: label,
-        'aria-label': label,
-      },
-      React.createElement('span', { className: 'dsh-claude-settings-repo-label' }, copy('repositoryButton')),
-    ),
   )
 }
 
