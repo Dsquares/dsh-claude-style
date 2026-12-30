@@ -29,6 +29,7 @@ export function createSettingsGeneralTab(): SettingsTab {
   function paletteName(prefs: Prefs) {
     if (prefs.paletteColors === BRAND_CLAUDE) return copy('brandClaude')
     if (prefs.paletteColors === BRAND_DEEPSEEK) return copy('brandDeepseek')
+    if (prefs.paletteColors === 'dsquares') return copy('brandDsquares')
     const name = selectedReaderScheme(prefs)?.name ?? ''
     return name === '' ? copy('paletteCustom') : name
   }

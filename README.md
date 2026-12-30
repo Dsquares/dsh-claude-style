@@ -6,6 +6,10 @@
 
 > **你的下一个 Claude Code Desktop，何必是 Claude Code。**
 
+## Dsquares 分支
+
+本分支保留完整的 Claude 风格体验，并新增基于公司品牌色的 **Dsquares** 配色：蓝色 `#1224bd`、天蓝 `#6cc1ff`、海军蓝 `#021254` 与浅蓝 `#ebf5ff`。它是 Claude 风格的默认配色，原有配色方案仍可在外观设置中选择。
+
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 [![version](https://img.shields.io/npm/v/dsh-claude-style?style=flat&label=version&color=D97757)](https://www.npmjs.com/package/dsh-claude-style)
@@ -16,7 +20,7 @@
 
 ## 预览
 
-在插件设置的「主题风格」中切换 Claude 与 DeepSeek 风格，明暗外观跟随系统。外观设置内置 Claude、DeepSeek、羊皮纸、森林、暮色、蔷薇六套配色预设，支持修改预设，或新建、复制、重命名与删除配色方案。
+在插件设置的「主题风格」中切换 Claude 与 DeepSeek 风格，明暗外观跟随系统。外观设置内置 Claude、Dsquares、DeepSeek、羊皮纸、森林、暮色、蔷薇七套配色预设，支持修改预设，或新建、复制、重命名与删除配色方案。
 
 在提供对应原生扩展点的宿主上，首页问候标题、工作区远程执行机标记与自绘模型座位的官方团队图标优先使用宿主原生插槽；搜索结果中的插件扩展分组与自定义条目可直接打开对应分组详情。宿主支持删除预留时，已归档会话删除先持有写锁再移除存储与归档，不支持删除的存储后端（如 SQLite）会明确提示并保留会话。未声明这些能力的旧版宿主继续使用原有实现。
 

@@ -6,6 +6,10 @@
 
 > **Your next Claude Code Desktop doesn't have to be Claude Code.**
 
+## Dsquares fork
+
+This fork keeps the full Claude-style experience and adds a **Dsquares** palette built from the company colours: blue `#1224bd`, sky `#6cc1ff`, navy `#021254` and pale blue `#ebf5ff`. It is the default palette for the Claude style, while the original presets remain available in Appearance.
+
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.en.md)
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red.svg)](README.md)
 [![version](https://img.shields.io/npm/v/dsh-claude-style?style=flat&label=version&color=D97757)](https://www.npmjs.com/package/dsh-claude-style)
@@ -16,7 +20,7 @@
 
 ## Preview
 
-Switch between Claude and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes six built-in color presets — Claude, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.
+Switch between Claude and DeepSeek styles under Theme style in plugin settings; light and dark modes follow the system. Appearance includes seven built-in color presets — Claude, Dsquares, DeepSeek, Parchment, Forest, Dusk and Rose — and lets you edit presets or create, duplicate, rename and delete custom color schemes.
 
 Where the host declares the matching native slots, the home greeting headline, the workspace execution-machine mark and the official team icon on the self-drawn model seat use those slots first, and plugin section groups and custom entries found in search open their section details directly. When the host supports deletion reservations, archived-session deletion holds the write lock before removing storage and archive membership, while storage backends that cannot delete sessions (such as SQLite) refuse explicitly and keep the session. Older hosts without these capabilities keep the previous behavior.
 

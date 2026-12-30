@@ -49,6 +49,7 @@ export function cardSchemes(prefs: Prefs): PaletteScheme[] {
 /** Each preset's name: a brand's default goes by the brand's, the others by their own. */
 const PRESET_LABELS: Record<PalettePreset, CopyKey> = {
   claude: 'brandClaude',
+  dsquares: 'brandDsquares',
   deepseek: 'brandDeepseek',
   parchment: 'palettePresetParchment',
   forest: 'palettePresetForest',
