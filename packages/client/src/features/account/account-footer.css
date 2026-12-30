@@ -154,6 +154,12 @@ body[data-dsh-claude-style] .dsh-claude-account-popover-row[role="button"]:focus
   background: var(--dsh-claude-hover-bg, rgba(0, 0, 0, 0.08));
   outline: none;
 }
+body[data-dsh-claude-style] .dsh-claude-account-popover-row[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+  user-select: none;
+}
 
 /* The rule under the account name belongs to the POPOVER, not to the row: it
    spans the panel's full width and sits outside the hover plate above. Its

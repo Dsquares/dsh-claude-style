@@ -81,10 +81,22 @@ export function createAccountRows(options: { hostMenu: HostAccountMenu, openBan(
    * so the hover plate covers the name and not the divider that follows it.
    * Whether that row is a button is the header sync's business (syncBanEntry).
    */
-  function buildAccountHeader(_username: string) {
+  function buildAccountHeader(username: string) {
     const header = buildElement('div', 'dsh-claude-account-popover-header')
     header.setAttribute('data-dsh-claude-ban-row', '')
-    // The profile row is disabled for D-Harness; the menu starts directly with Settings.
+
+    const rowEl = buildElement('div', 'dsh-claude-account-popover-row')
+    rowEl.setAttribute('aria-disabled', 'true')
+    rowEl.setAttribute('data-dsh-disabled-profile', '')
+
+    const nameEl = buildElement('div', 'dsh-claude-account-popover-name', username)
+
+    const divider = buildElement('div', 'dsh-claude-account-popover-divider')
+    divider.setAttribute('role', 'separator')
+
+    rowEl.appendChild(nameEl)
+    header.appendChild(rowEl)
+    header.appendChild(divider)
     return header
   }
 
@@ -111,6 +123,12 @@ export function createAccountRows(options: { hostMenu: HostAccountMenu, openBan(
    * role, no stop in the tab order, no hover plate (account-footer.css).
    */
   function syncBanEntry(rowEl: HTMLElement) {
+    if (rowEl.getAttribute('aria-disabled') === 'true') {
+      rowEl.removeAttribute('role')
+      rowEl.removeAttribute('tabindex')
+      rowEl.removeAttribute('aria-haspopup')
+      return
+    }
     const available = options.banAvailable()
     if (available === (rowEl.getAttribute('role') === 'button')) return
     if (available) {
@@ -141,6 +159,7 @@ export function createAccountRows(options: { hostMenu: HostAccountMenu, openBan(
     if (banRow && !banRow.__dshBanBound) {
       banRow.__dshBanBound = true
       banRow.addEventListener('click', e => {
+        if (banRow.querySelector('[aria-disabled="true"]') !== null) return
         if (!options.banAvailable()) return
         // The row's gesture is the easter egg, not a menu selection.
         e.preventDefault()
@@ -148,6 +167,7 @@ export function createAccountRows(options: { hostMenu: HostAccountMenu, openBan(
         options.openBan()
       })
       banRow.addEventListener('keydown', e => {
+        if (banRow.querySelector('[aria-disabled="true"]') !== null) return
         if (e.key !== 'Enter' && e.key !== ' ') return
         if (!options.banAvailable()) return
         e.preventDefault()
